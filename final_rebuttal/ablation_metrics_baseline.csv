@@ -1,0 +1,4 @@
+Modality,Silhouette Score (Higher is Better),Davies-Bouldin (Lower is Better)
+Deep Features Only (PCA 95%),0.1288,3.1398
+Morphological Features Only,0.1797,1.8685
+Simple Concatenation Fusion (PCA 95%),0.1273,3.1486
